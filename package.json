@@ -1,0 +1,5 @@
+{
+  "name": "toasteros-boot-test",
+  "private": true,
+  "devDependencies": { "v86": "0.5.504" }
+}

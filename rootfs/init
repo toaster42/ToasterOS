@@ -1,0 +1,15 @@
+#!/bin/sh
+mount -t devtmpfs devtmpfs /dev
+mount -t proc proc /proc
+mount -t sysfs sysfs /sys
+mount -t tmpfs tmpfs /tmp
+hostname panther
+export HOME=/home/toaster TERM=vt102
+mkdir -p "$HOME"
+cd "$HOME"
+mount -t 9p -o trans=virtio host9p /mnt
+export PS1='ToasterOS# '
+echo 'Welcome to ToasterOS'
+while :; do
+    setsid sh -c 'exec /bin/sh -i </dev/ttyS0 >/dev/ttyS0 2>&1'
+done
