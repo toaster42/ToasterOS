@@ -7,7 +7,7 @@ fw="$work/firmware/seabios-rel-1.16.2"
 src=$(mktemp -d "$work/source.XXXXXX")
 mkdir -p "$src"/{inputs,resolved,legal}
 cp -r Makefile configs rootfs scripts README.md LICENSE package*.json "$src/"
-cp "$work"/{buildroot-2025.02.21.tar.xz,firmware/seabios.tar.gz} "$src/inputs/"
+cp "$work"/{buildroot-2025.02.21.tar.xz,seabios.tar.gz} "$src/inputs/"
 cp "$out/../.config" "$src/resolved/buildroot.config"
 cp "$out/build/linux-6.12.123/.config" "$src/resolved/linux.config"
 cp "$out/build/busybox-1.37.0/.config" "$src/resolved/busybox.config"
