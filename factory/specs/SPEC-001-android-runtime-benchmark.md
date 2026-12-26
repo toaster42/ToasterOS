@@ -53,7 +53,7 @@ An operator can build locally, probe offline support, run a seeded matrix, resum
 - **AC-6**: PID fixtures and device snapshots yield B/R/F/C and paired N PSS totals and signed deltas. Missing controls, PID reuse or incomplete attribution cannot produce affected comparisons.
 - **AC-7**: Perfetto replay computes the maximum simultaneous RSS sum and baseline delta. Offset peaks and dropped samples exercise the parser. Incomplete traces cannot qualify.
 - **AC-8**: Fake adb tests verify seeded scheduling, fresh processes, watchdogs, append-only retries and resume. Real runs retain every failure, rehearsal and unsupported outcome.
-- **AC-9**: Strict JSONL and adapter fixture tests reject unknown fields, guest text in telemetry, fabricated counts, invalid coverage and inconsistent event or control identities.
+- **AC-9**: Canonical v1 JSONL (modelId, inferenceBackendId) and ExecutionResult (schemaVersion 1, streamMode, uppercase status, constrained mutatedPaths) fixture tests reject unknown fields, guest text in telemetry, fabricated counts, invalid coverage and inconsistent event or control identities.
 - **AC-10**: Golden reports verify denominators, paired differences, median, p90, ranges and budget decisions. Missing budgets or insufficient device evidence leave selection open.
 - **AC-11**: Finalist mode records 20 turns per lifecycle strategy plus idle control and separate cancellation, workspace replacement and pressure cases. Stale state, replay or lost model disqualifies reuse.
 - **AC-12**: The three scoped docs cover local build, model provisioning, device commands, budgets, interpretation and cleanup. Reproduce host checks and distinguish pending device evidence in QA.

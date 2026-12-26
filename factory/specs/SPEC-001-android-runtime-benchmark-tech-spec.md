@@ -25,8 +25,8 @@ One closed object per attempt. All keys required. `?` allows null, `u` means non
 ```text
 schemaVersion:1, runId:s, attemptId:s, taskId:s, attempt:u, block:u, order:u, seed:u, rehearsal:boolean
 pass:probe|timing|pss|rss|lifecycle, condition:unloaded|resident
-runtimeId:javascript|shell|python|linux|native, backendId:s?, delegate:s?
-model:s?, modelSha256:s?, quantization:s?, contextWindowRequested:u?, contextWindowVerified:u?
+runtimeId:javascript|shell|python|linux|native, inferenceBackendId:s?, delegate:s?
+modelId:s?, modelSha256:s?, quantization:s?, contextWindowRequested:u?, contextWindowVerified:u?
 prefillTokens:u?, prefillProvenance:measured|estimated|unavailable
 decodeTokens:u?, decodeProvenance:measured|estimated|unavailable
 status:ok|unsupported|timeout|crash|cancelled|invalid|model_lost|incomplete|interrupted
@@ -45,12 +45,12 @@ Compute timingMs in listed order from ready-t0, t1-t0, t1-ready, t6-ready and t6
 ### Execution result v1, internal only
 
 ```text
-callId:s, status:ok|nonzero|timeout|cancelled|startup_error|error, exitCode:integer?
+schemaVersion:1, callId:s, streamMode:SEPARATE|COMBINED|NONE, status:EXITED|TIMED_OUT|CANCELLED|STARTUP_ERROR|ERROR, exitCode:integer?
 stdout:Stream?, stderr:Stream?, combined:Stream?, workspaceEffect:ISOLATED|KNOWN_PATHS|UNKNOWN_MUTATION, mutatedPaths:s[]
 Stream = {text:string,capturedBytes:u,totalBytes:u?,truncated:boolean?,coverage:COMPLETE|LIMITED_BY_PRODUCER|UNKNOWN}
 ```
 
-Use either separate streams or combined, all null only when unavailable. Count UTF-8 bytes, use null for unknown totals, truncation or exit codes. Complete implies exact capture, producer clipping implies truncated true. Store loss is a separate `LIMITED_BY_STORE` annotation. No execution output enters JSONL. Sandbox effects are ISOLATED with empty host paths. Only approved host writes can supply KNOWN_PATHS. Exercise fixtures only for future integration. Preserve current MCP limits, defer any experimental 32 KiB combined bridge until retention tests.
+SEPARATE uses stdout and stderr only. COMBINED uses combined only. NONE requires all null. EXITED zero or nonzero records an observed code, null means unobserved. STARTUP_ERROR precedes execution. ERROR covers other runtime or transport failures. Only KNOWN_PATHS has a nonempty list of validated workspace-relative paths. Count UTF-8 bytes, use null for unknown totals, truncation or exit codes. Complete implies exact capture, producer clipping implies truncated true. Store loss is a separate `LIMITED_BY_STORE` annotation. No execution output enters JSONL. Sandbox effects are ISOLATED with empty host paths. Only approved host writes can supply KNOWN_PATHS. Exercise fixtures only for future integration. Preserve current MCP limits, defer any experimental 32 KiB combined bridge until retention tests.
 
 ## 3. File Ownership Partitioning (Disjoint Parallel Waves)
 
