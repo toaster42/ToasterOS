@@ -1,6 +1,6 @@
 # SPEC-001: Android runtime benchmark and host driver
 
-- **Status**: `draft`
+- **Status**: `gate1_approved`
 - **Target Project**: `.`
 - **Owner / Requester**: CinchRT and ToasterOS joint project, Track B
 - **Created**: 2026-12-25
@@ -68,6 +68,6 @@ No unresolved design questions. Device budgets are mandatory run inputs for sele
 
 ## 8. Gate 1 Approval
 
-- **Approved By**: `<Pending>`
-- **Approved At**: `<Pending>`
-- **Run ID**: `<RUN-YYYYMMDD-NNN>`
+- **Approved By**: `CinchRT project coordinator`
+- **Approved At**: `2026-12-26T02:07:22Z`
+- **Run ID**: `RUN-20261226-001`
