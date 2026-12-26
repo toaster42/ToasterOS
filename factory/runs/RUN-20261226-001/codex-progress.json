@@ -1,0 +1,136 @@
+{
+  "graph": "2b3069ec7210992b04aeb102e3eaf31a3d4e9ff1be1aad16bde8f99f9bb591be",
+  "approval": "197484e3eefcceb09d9c72e96b45911b4efe79403b5e3f12c16391fc16df88b6",
+  "completed": {
+    "android": "Integrated android with benchmark protocol, inspected owned paths and passed targeted checks.",
+    "assets": "Integrated assets with benchmark protocol, inspected owned paths and passed targeted checks.",
+    "driver": "Integrated driver with benchmark protocol, inspected owned paths and passed targeted checks.",
+    "contracts": "Inspected report and schema, docs, integrated driver and ledger evidence"
+  },
+  "worktree": "9d5dc6f0deb565dc5ddd0a46258a56283c6726742be6f6f28dc8ec2a953f111f",
+  "lintBaseline": null,
+  "t3": {
+    "engine": "native",
+    "reason": "confirmed T3 session and available tools",
+    "batch": {},
+    "checks": {
+      "review": {
+        "status": "passed",
+        "ref": "/root/recheck",
+        "evidence": "Independent recheck approved. Probe aligned to 150 s. No critical/high issues.",
+        "files": []
+      },
+      "qa": {
+        "status": "passed",
+        "ref": "/root/recheckqa",
+        "evidence": "Independent host recheck approved 16 Node, 388 synthetic records, 19 oracles. Parent verified clean build and APK.",
+        "files": []
+      }
+    },
+    "limit": 2,
+    "history": [
+      {
+        "task": "android",
+        "status": "passed",
+        "ref": "/root/android",
+        "evidence": "Inspected controller, offline policy and model. Signed APK verified, 3/3 tests, lint 0 errors.",
+        "files": [
+          "experiments/android/.gitignore",
+          "experiments/android/app/build.gradle.kts",
+          "experiments/android/app/src/main/AndroidManifest.xml",
+          "experiments/android/app/src/main/java/org/toasteros/bench/LiteResident.kt",
+          "experiments/android/app/src/main/java/org/toasteros/bench/MainActivity.kt",
+          "experiments/android/app/src/main/java/org/toasteros/bench/OfflineGuest.kt",
+          "experiments/android/app/src/main/java/org/toasteros/bench/Trial.kt",
+          "experiments/android/app/src/main/res/drawable/benchmark.xml",
+          "experiments/android/app/src/main/res/values/strings.xml",
+          "experiments/android/app/src/main/res/xml/extraction.xml",
+          "experiments/android/app/src/test/java/org/toasteros/bench/TrialTest.kt",
+          "experiments/android/build.gradle.kts",
+          "experiments/android/gradle.properties",
+          "experiments/android/gradle/wrapper/gradle-wrapper.jar",
+          "experiments/android/gradle/wrapper/gradle-wrapper.properties",
+          "experiments/android/gradlew",
+          "experiments/android/gradlew.bat",
+          "experiments/android/settings.gradle.kts"
+        ]
+      },
+      {
+        "task": "assets",
+        "status": "passed",
+        "ref": "/root/assets",
+        "evidence": "Reviewed workers, pins and bundler. All four smoke passes, 3/3 mutation-tested cases, packaged 22 assets verified.",
+        "files": [
+          "experiments/android/assets/.gitignore",
+          "experiments/android/assets/assets.test.mjs",
+          "experiments/android/assets/bridge.mjs",
+          "experiments/android/assets/build.mjs",
+          "experiments/android/assets/checks.mjs",
+          "experiments/android/assets/index.html",
+          "experiments/android/assets/javascript.mjs",
+          "experiments/android/assets/linux.mjs",
+          "experiments/android/assets/pins.mjs",
+          "experiments/android/assets/python.mjs",
+          "experiments/android/assets/sha256.json",
+          "experiments/android/assets/shell.mjs",
+          "experiments/android/assets/smoke.mjs",
+          "experiments/android/assets/sources.txt",
+          "experiments/android/assets/verify-apk.mjs",
+          "experiments/android/assets/worker.mjs",
+          "experiments/android/assets/zlib.mjs",
+          "experiments/android/package-lock.json",
+          "experiments/android/package.json"
+        ]
+      },
+      {
+        "task": "driver",
+        "status": "passed",
+        "ref": "/root/driver",
+        "evidence": "Inspected driver, journal, RPC, parsers and scheduler. 7/7 Node tests and CLI syntax passed. Contracts integration in next batch.",
+        "files": [
+          "experiments/android/host/cli.mjs",
+          "experiments/android/host/device.mjs",
+          "experiments/android/host/driver.mjs",
+          "experiments/android/host/driver.test.mjs",
+          "experiments/android/host/memory.mjs",
+          "experiments/android/host/profile.example.json"
+        ]
+      },
+      {
+        "task": "contracts",
+        "status": "passed",
+        "ref": "/root/contracts",
+        "evidence": "15 Node tests, guide checks and 388 synthetic records passed. Parent integration added clock rejection regression under driver.",
+        "files": [
+          "docs/cinchrt.md",
+          "experiments/android/contracts/check-docs.mjs",
+          "experiments/android/contracts/contracts.test.mjs",
+          "experiments/android/contracts/index.mjs",
+          "experiments/android/contracts/report.mjs",
+          "experiments/android/contracts/validate.mjs",
+          "experiments/phase0/README.md",
+          "experiments/phase0/android.md"
+        ]
+      },
+      {
+        "checks": {
+          "review": {
+            "status": "passed",
+            "ref": "/root/review",
+            "evidence": "Approved host scope. Medium residual probe timeout mismatch. No critical/high findings.",
+            "files": []
+          },
+          "qa": {
+            "status": "passed",
+            "ref": "/root/qa",
+            "evidence": "Approved host readiness AC-1..12. Rechecked 15 tests, docs, synthetic integration, signature and asset inventory.",
+            "files": []
+          }
+        },
+        "revision": "540cda6ae9c4c509913ae448201d41e03b7318c3f7aae2e3c4fb27508af2653c",
+        "remediation": "Probe 150s and lifecycle 360s overall watchdog, host 16/16 including red regression, individual step limits unchanged"
+      }
+    ],
+    "revision": "9d5dc6f0deb565dc5ddd0a46258a56283c6726742be6f6f28dc8ec2a953f111f"
+  }
+}

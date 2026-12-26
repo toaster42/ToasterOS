@@ -1,0 +1,7 @@
+> smoke-assets
+> node assets/smoke.mjs
+
+javascript passed
+shell passed
+python passed
+linux passed

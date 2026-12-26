@@ -1,0 +1,4 @@
+> check-docs
+> node contracts/check-docs.mjs
+
+Benchmark guides, links and command references verified

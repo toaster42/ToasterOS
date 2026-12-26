@@ -1,0 +1,1 @@
+{"name": "host", "command": "cd experiments/android; npm test", "exitCode": 0, "elapsedSeconds": 1.69, "completedAtUtc": "2026-12-26T02:25:01.757399+00:00"}

@@ -1,0 +1,27 @@
+> test
+> node --test host/*.test.mjs contracts/*.test.mjs assets/*.test.mjs
+
+✔ rejects extra bytes, wrong neighbor and missing backup (1.8239ms)
+✔ echo cannot signal success and nonzero shell status fails (0.8632ms)
+✔ pinned inventory fails closed for changed bytes, missing and added files (0.4204ms)
+✔ closed telemetry rejects leaks, bad provenance, clock and derived costs (23.2523ms)
+✔ execution fixtures enforce stream shapes, UTF-8, producer loss and workspace confinement (2.1093ms)
+✔ paired report rejects incorrect controls and mixed profiles (58.2837ms)
+✔ primary p90, worst memory and lifecycle gates reject missing or failed evidence (131.8381ms)
+✔ malformed clock replies leave the last valid journal state intact (7.7219ms)
+✔ whole-job watchdog allows probes without relaxing measured steps (0.3379ms)
+✔ seed rotation and PSS control precedence (1.2186ms)
+✔ fresh process, watchdog and timing without profiler (10.9599ms)
+✔ interrupted resume is append-only and does not replace a failed primary (26.1145ms)
+✔ PSS parser rejects unrelated bindings, recycled PID and missing totals (3.1928ms)
+✔ Perfetto simultaneous sums reject gaps, partial polls and PID reuse (1.7591ms)
+✔ resident PSS records model provenance and signed deltas against matching N only (1.2257ms)
+✔ lifecycle rejects stale handles or silent replay (0.5672ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 475.7731

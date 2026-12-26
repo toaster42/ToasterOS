@@ -1,0 +1,1 @@
+{"name": "smoke", "command": "cd experiments/android; npm run smoke-assets", "exitCode": 0, "elapsedSeconds": 27.47, "completedAtUtc": "2026-12-26T02:21:07.479825+00:00"}

@@ -1,0 +1,1 @@
+{"name": "clean", "command": "cd experiments/android; .\\gradlew.bat clean :app:assembleRelease :app:lintRelease :app:testReleaseUnitTest --offline", "exitCode": 0, "elapsedSeconds": 85.52, "completedAtUtc": "2026-12-26T02:26:30.833128+00:00"}
