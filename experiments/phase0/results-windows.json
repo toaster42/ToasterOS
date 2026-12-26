@@ -1,0 +1,282 @@
+{
+  "node": "v26.15.0",
+  "platform": "win32",
+  "cpu": "AMD Ryzen 7 7735HS with Radeon Graphics        ",
+  "runs": 5,
+  "summary": [
+    {
+      "backend": "python",
+      "passed": 5,
+      "bootMs": 2253.36,
+      "taskMs": 7.65,
+      "elapsedMs": 2261.01,
+      "peakMiB": 159.89
+    },
+    {
+      "backend": "javascript",
+      "passed": 5,
+      "bootMs": 31.12,
+      "taskMs": 11.89,
+      "elapsedMs": 43.54,
+      "peakMiB": 44.96
+    },
+    {
+      "backend": "shell",
+      "passed": 5,
+      "bootMs": 253.56,
+      "taskMs": 87.07,
+      "elapsedMs": 339.05,
+      "peakMiB": 69.77
+    },
+    {
+      "backend": "linux",
+      "passed": 5,
+      "bootMs": 838,
+      "taskMs": 716,
+      "elapsedMs": 1555,
+      "peakMiB": 594.37
+    }
+  ],
+  "samples": [
+    {
+      "run": 1,
+      "backend": "linux",
+      "demo": true,
+      "memoryMiB": 64,
+      "iterations": 6,
+      "cpus": 1,
+      "workers": 51,
+      "peakWorkers": 41,
+      "bootMs": 862,
+      "version": "6.4.16-00012-gf3e782cb608b",
+      "completed": 6,
+      "linearMiB": 64,
+      "elapsedMs": 1578,
+      "hostRssMiB": 587,
+      "peakMiB": 594.58984375,
+      "taskMs": 716
+    },
+    {
+      "run": 1,
+      "backend": "python",
+      "completed": 6,
+      "bootMs": 2235.8298999999997,
+      "elapsedMs": 2242.8505999999998,
+      "peakMiB": 162.16796875,
+      "taskMs": 7.0207000000000335
+    },
+    {
+      "run": 1,
+      "backend": "javascript",
+      "completed": 6,
+      "bootMs": 32.7,
+      "elapsedMs": 44.58840000000001,
+      "peakMiB": 44.75,
+      "taskMs": 11.888400000000004
+    },
+    {
+      "run": 1,
+      "backend": "shell",
+      "completed": 6,
+      "bootMs": 249.6526,
+      "elapsedMs": 336.7188,
+      "peakMiB": 70.37109375,
+      "find": false,
+      "substitution": true,
+      "hostCommand": true,
+      "taskMs": 87.06619999999998
+    },
+    {
+      "run": 2,
+      "backend": "python",
+      "completed": 6,
+      "bootMs": 2253.3572,
+      "elapsedMs": 2261.0101,
+      "peakMiB": 158.55078125,
+      "taskMs": 7.652900000000045
+    },
+    {
+      "run": 2,
+      "backend": "javascript",
+      "completed": 6,
+      "bootMs": 31.6869,
+      "elapsedMs": 43.5358,
+      "peakMiB": 45,
+      "taskMs": 11.8489
+    },
+    {
+      "run": 2,
+      "backend": "shell",
+      "completed": 6,
+      "bootMs": 239.2936,
+      "elapsedMs": 321.23530000000005,
+      "peakMiB": 68.37890625,
+      "find": false,
+      "substitution": true,
+      "hostCommand": true,
+      "taskMs": 81.94170000000005
+    },
+    {
+      "run": 2,
+      "backend": "linux",
+      "demo": true,
+      "memoryMiB": 64,
+      "iterations": 6,
+      "cpus": 1,
+      "workers": 51,
+      "peakWorkers": 41,
+      "bootMs": 830,
+      "version": "6.4.16-00012-gf3e782cb608b",
+      "completed": 6,
+      "linearMiB": 64,
+      "elapsedMs": 1561,
+      "hostRssMiB": 587,
+      "peakMiB": 595.125,
+      "taskMs": 731
+    },
+    {
+      "run": 3,
+      "backend": "javascript",
+      "completed": 6,
+      "bootMs": 30.691300000000002,
+      "elapsedMs": 42.620000000000005,
+      "peakMiB": 44.77734375,
+      "taskMs": 11.928700000000003
+    },
+    {
+      "run": 3,
+      "backend": "shell",
+      "completed": 6,
+      "bootMs": 287.2217,
+      "elapsedMs": 376.9217,
+      "peakMiB": 68.546875,
+      "find": false,
+      "substitution": true,
+      "hostCommand": true,
+      "taskMs": 89.69999999999999
+    },
+    {
+      "run": 3,
+      "backend": "linux",
+      "demo": true,
+      "memoryMiB": 64,
+      "iterations": 6,
+      "cpus": 1,
+      "workers": 51,
+      "peakWorkers": 41,
+      "bootMs": 833,
+      "version": "6.4.16-00012-gf3e782cb608b",
+      "completed": 6,
+      "linearMiB": 64,
+      "elapsedMs": 1555,
+      "hostRssMiB": 587,
+      "peakMiB": 594.0234375,
+      "taskMs": 722
+    },
+    {
+      "run": 3,
+      "backend": "python",
+      "completed": 6,
+      "bootMs": 2271.8727,
+      "elapsedMs": 2283.8892,
+      "peakMiB": 159.4375,
+      "taskMs": 12.016500000000178
+    },
+    {
+      "run": 4,
+      "backend": "shell",
+      "completed": 6,
+      "bootMs": 253.5607,
+      "elapsedMs": 339.045,
+      "peakMiB": 69.76953125,
+      "find": false,
+      "substitution": true,
+      "hostCommand": true,
+      "taskMs": 85.48430000000002
+    },
+    {
+      "run": 4,
+      "backend": "linux",
+      "demo": true,
+      "memoryMiB": 64,
+      "iterations": 6,
+      "cpus": 1,
+      "workers": 51,
+      "peakWorkers": 41,
+      "bootMs": 838,
+      "version": "6.4.16-00012-gf3e782cb608b",
+      "completed": 6,
+      "linearMiB": 64,
+      "elapsedMs": 1523,
+      "hostRssMiB": 587,
+      "peakMiB": 594.25,
+      "taskMs": 685
+    },
+    {
+      "run": 4,
+      "backend": "python",
+      "completed": 6,
+      "bootMs": 2181.944,
+      "elapsedMs": 2190.6325,
+      "peakMiB": 159.890625,
+      "taskMs": 8.688500000000204
+    },
+    {
+      "run": 4,
+      "backend": "javascript",
+      "completed": 6,
+      "bootMs": 30.564200000000003,
+      "elapsedMs": 41.95049999999999,
+      "peakMiB": 45.0859375,
+      "taskMs": 11.386299999999988
+    },
+    {
+      "run": 5,
+      "backend": "linux",
+      "demo": true,
+      "memoryMiB": 64,
+      "iterations": 6,
+      "cpus": 1,
+      "workers": 51,
+      "peakWorkers": 41,
+      "bootMs": 838,
+      "version": "6.4.16-00012-gf3e782cb608b",
+      "completed": 6,
+      "linearMiB": 64,
+      "elapsedMs": 1512,
+      "hostRssMiB": 587,
+      "peakMiB": 594.37109375,
+      "taskMs": 674
+    },
+    {
+      "run": 5,
+      "backend": "python",
+      "completed": 6,
+      "bootMs": 2257.5923000000003,
+      "elapsedMs": 2264.7955,
+      "peakMiB": 161.70703125,
+      "taskMs": 7.203199999999924
+    },
+    {
+      "run": 5,
+      "backend": "javascript",
+      "completed": 6,
+      "bootMs": 31.115199999999998,
+      "elapsedMs": 49.528499999999994,
+      "peakMiB": 44.95703125,
+      "taskMs": 18.413299999999996
+    },
+    {
+      "run": 5,
+      "backend": "shell",
+      "completed": 6,
+      "bootMs": 260.4582,
+      "elapsedMs": 348.5995,
+      "peakMiB": 70.26171875,
+      "find": false,
+      "substitution": true,
+      "hostCommand": true,
+      "taskMs": 88.1413
+    }
+  ]
+}
