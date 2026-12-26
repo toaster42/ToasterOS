@@ -1,0 +1,23 @@
+{
+  "name": "toasteros-android-benchmark",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "assets": "node assets/build.mjs",
+    "verify-apk": "node assets/verify-apk.mjs",
+    "smoke-assets": "node assets/smoke.mjs",
+    "check-docs": "node contracts/check-docs.mjs",
+    "test": "node --test host/*.test.mjs contracts/*.test.mjs assets/*.test.mjs"
+  },
+  "dependencies": {
+    "just-bash": "3.6.5",
+    "pyodide": "314.0.8",
+    "quickjs-emscripten": "0.32.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "fflate": "0.8.4",
+    "playwright-core": "1.66.1"
+  }
+}

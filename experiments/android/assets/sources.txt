@@ -1,0 +1,9 @@
+Local evaluation only. No permission to redistribute these combined artifacts is implied.
+Verify complete upstream source and notices before any redistribution.
+linux-wasm demo https://github.com/joelseverin/linux-wasm/tree/855319c0fed3b98e23979e364a1d6270322d3975
+Linux and runtime GPL-2.0-only. Runtime memory maximum changed to 1024 Wasm pages and ES module export added.
+Guest userspace includes BusyBox. Consult corresponding upstream sources for component notices.
+Pyodide 314.0.8 MPL-2.0 https://github.com/pyodide/pyodide
+Python 3.14.2 PSF-2.0 https://www.python.org/downloads/release/python-3142/
+quickjs-emscripten 0.32.0 MIT and just-bash 3.6.5 Apache-2.0. See adjoining license files.
+Npm package identities and integrity digests are in experiments/android/package-lock.json.
