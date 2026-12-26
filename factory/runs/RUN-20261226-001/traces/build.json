@@ -1,0 +1,1 @@
+{"name": "build", "command": "cd experiments/android; .\\gradlew.bat :app:assembleRelease :app:lintRelease :app:testReleaseUnitTest", "exitCode": 0, "elapsedSeconds": 69.97, "completedAtUtc": "2026-12-26T02:22:17.464716+00:00"}

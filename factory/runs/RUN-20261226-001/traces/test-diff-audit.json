@@ -1,0 +1,86 @@
+{
+  "newTestFiles": [
+    "experiments/android/app/src/test/java/org/toasteros/bench/TrialTest.kt",
+    "experiments/android/assets/assets.test.mjs",
+    "experiments/android/contracts/contracts.test.mjs",
+    "experiments/android/host/driver.test.mjs"
+  ],
+  "newTestFunctions": [
+    {
+      "file": "experiments/android/app/src/test/java/org/toasteros/bench/TrialTest.kt",
+      "testName": "validatesOrderAndWatchdogs"
+    },
+    {
+      "file": "experiments/android/app/src/test/java/org/toasteros/bench/TrialTest.kt",
+      "testName": "rejectsStaleDuplicateAndInvalidReplies"
+    },
+    {
+      "file": "experiments/android/app/src/test/java/org/toasteros/bench/TrialTest.kt",
+      "testName": "detectsLostResidentSession"
+    },
+    {
+      "file": "experiments/android/assets/assets.test.mjs",
+      "testName": "rejects extra bytes, wrong neighbor and missing backup"
+    },
+    {
+      "file": "experiments/android/assets/assets.test.mjs",
+      "testName": "echo cannot signal success and nonzero shell status fails"
+    },
+    {
+      "file": "experiments/android/assets/assets.test.mjs",
+      "testName": "pinned inventory fails closed for changed bytes, missing and added files"
+    },
+    {
+      "file": "experiments/android/contracts/contracts.test.mjs",
+      "testName": "closed telemetry rejects leaks, bad provenance, clock and derived costs"
+    },
+    {
+      "file": "experiments/android/contracts/contracts.test.mjs",
+      "testName": "execution fixtures enforce stream shapes, UTF-8, producer loss and workspace confinement"
+    },
+    {
+      "file": "experiments/android/contracts/contracts.test.mjs",
+      "testName": "paired report rejects incorrect controls and mixed profiles"
+    },
+    {
+      "file": "experiments/android/contracts/contracts.test.mjs",
+      "testName": "primary p90, worst memory and lifecycle gates reject missing or failed evidence"
+    },
+    {
+      "file": "experiments/android/host/driver.test.mjs",
+      "testName": "malformed clock replies leave the last valid journal state intact"
+    },
+    {
+      "file": "experiments/android/host/driver.test.mjs",
+      "testName": "whole-job watchdog allows probes without relaxing measured steps"
+    },
+    {
+      "file": "experiments/android/host/driver.test.mjs",
+      "testName": "seed rotation and PSS control precedence"
+    },
+    {
+      "file": "experiments/android/host/driver.test.mjs",
+      "testName": "fresh process, watchdog and timing without profiler"
+    },
+    {
+      "file": "experiments/android/host/driver.test.mjs",
+      "testName": "interrupted resume is append-only and does not replace a failed primary"
+    },
+    {
+      "file": "experiments/android/host/driver.test.mjs",
+      "testName": "PSS parser rejects unrelated bindings, recycled PID and missing totals"
+    },
+    {
+      "file": "experiments/android/host/driver.test.mjs",
+      "testName": "Perfetto simultaneous sums reject gaps, partial polls and PID reuse"
+    },
+    {
+      "file": "experiments/android/host/driver.test.mjs",
+      "testName": "resident PSS records model provenance and signed deltas against matching N only"
+    },
+    {
+      "file": "experiments/android/host/driver.test.mjs",
+      "testName": "lifecycle rejects stale handles or silent replay"
+    }
+  ]
+}

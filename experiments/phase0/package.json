@@ -1,0 +1,13 @@
+{
+  "name": "toasteros-phase0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "bench": "node bench.mjs"
+  },
+  "dependencies": {
+    "just-bash": "3.6.5",
+    "pyodide": "314.0.8",
+    "quickjs-emscripten": "0.32.0"
+  }
+}

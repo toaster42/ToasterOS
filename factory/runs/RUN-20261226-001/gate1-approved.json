@@ -1,0 +1,10 @@
+{
+    "runId":  "RUN-20261226-001",
+    "specPath":  "factory/specs/SPEC-001-android-runtime-benchmark.md",
+    "specSha256":  "a246f2a5bcfe724f1a38f0b249dee65eff692f0273fe3edeefdf9fa37295783d",
+    "targetProject":  ".",
+    "approvedAtUtc":  "2026-12-26T02:07:22Z",
+    "approvalMode":  "standard",
+    "decisionBasis":  "human",
+    "approvedBy":  "CinchRT project coordinator"
+}

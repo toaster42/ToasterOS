@@ -1,0 +1,1 @@
+{"name": "assets", "command": "cd experiments/android; npm run assets", "exitCode": 0, "elapsedSeconds": 4.52, "completedAtUtc": "2026-12-26T02:20:39.987168+00:00"}

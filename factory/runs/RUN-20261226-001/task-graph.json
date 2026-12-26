@@ -1,0 +1,175 @@
+{
+  "stack_profile": {
+    "host_hint": "t3_code",
+    "install_cmd": "npm install",
+    "test_cmd": "npm test",
+    "build_cmd": "cd experiments/android; .\\gradlew.bat :app:assembleRelease :app:lintRelease :app:testReleaseUnitTest",
+    "host_cmd": "cd experiments/android; npm test"
+  },
+  "waves": [
+    {
+      "id": 1,
+      "tasks": [
+        {
+          "id": "android",
+          "title": "android",
+          "instructions": "Implement SPEC-001 android",
+          "owned_paths": [
+            "experiments/android/app",
+            "experiments/android/gradle",
+            "experiments/android/gradlew",
+            "experiments/android/gradlew.bat",
+            "experiments/android/settings.gradle.kts",
+            "experiments/android/build.gradle.kts",
+            "experiments/android/gradle.properties",
+            "experiments/android/.gitignore"
+          ],
+          "acceptance_criteria": [
+            "AC-1",
+            "AC-2",
+            "AC-3",
+            "AC-4",
+            "AC-5",
+            "AC-11"
+          ],
+          "context": {
+            "specSha256": "a246f2a5bcfe724f1a38f0b249dee65eff692f0273fe3edeefdf9fa37295783d",
+            "exclusions": [
+              "No nested dispatch, ledger edits or publishing"
+            ],
+            "contracts": [
+              {
+                "path": "factory/specs/SPEC-001-android-runtime-benchmark-tech-spec.md",
+                "sha256": "1ef215076f4d25c5a051297f4a7e338d0f2326b3b6fdeb89992f4f7d18bf9cf7"
+              }
+            ],
+            "terminology": [
+              {
+                "path": "factory/knowledge/GLOSSARY.md",
+                "sha256": "993b59cfa406ad6f5a1fded67a08319d23ccd962786a7cc212dd634832f07fed"
+              }
+            ],
+            "decisions": [],
+            "lessons": []
+          },
+          "depends_on": []
+        },
+        {
+          "id": "assets",
+          "title": "assets",
+          "instructions": "Implement SPEC-001 assets",
+          "owned_paths": [
+            "experiments/android/assets",
+            "experiments/android/package.json",
+            "experiments/android/package-lock.json"
+          ],
+          "acceptance_criteria": [
+            "AC-1",
+            "AC-2",
+            "AC-3"
+          ],
+          "context": {
+            "specSha256": "a246f2a5bcfe724f1a38f0b249dee65eff692f0273fe3edeefdf9fa37295783d",
+            "exclusions": [
+              "No nested dispatch, ledger edits or publishing"
+            ],
+            "contracts": [
+              {
+                "path": "factory/specs/SPEC-001-android-runtime-benchmark-tech-spec.md",
+                "sha256": "1ef215076f4d25c5a051297f4a7e338d0f2326b3b6fdeb89992f4f7d18bf9cf7"
+              }
+            ],
+            "terminology": [
+              {
+                "path": "factory/knowledge/GLOSSARY.md",
+                "sha256": "993b59cfa406ad6f5a1fded67a08319d23ccd962786a7cc212dd634832f07fed"
+              }
+            ],
+            "decisions": [],
+            "lessons": []
+          },
+          "depends_on": []
+        },
+        {
+          "id": "driver",
+          "title": "driver",
+          "instructions": "Implement SPEC-001 driver",
+          "owned_paths": [
+            "experiments/android/host"
+          ],
+          "acceptance_criteria": [
+            "AC-4",
+            "AC-5",
+            "AC-6",
+            "AC-7",
+            "AC-8",
+            "AC-10",
+            "AC-11"
+          ],
+          "context": {
+            "specSha256": "a246f2a5bcfe724f1a38f0b249dee65eff692f0273fe3edeefdf9fa37295783d",
+            "exclusions": [
+              "No nested dispatch, ledger edits or publishing"
+            ],
+            "contracts": [
+              {
+                "path": "factory/specs/SPEC-001-android-runtime-benchmark-tech-spec.md",
+                "sha256": "1ef215076f4d25c5a051297f4a7e338d0f2326b3b6fdeb89992f4f7d18bf9cf7"
+              }
+            ],
+            "terminology": [
+              {
+                "path": "factory/knowledge/GLOSSARY.md",
+                "sha256": "993b59cfa406ad6f5a1fded67a08319d23ccd962786a7cc212dd634832f07fed"
+              }
+            ],
+            "decisions": [],
+            "lessons": []
+          },
+          "depends_on": []
+        },
+        {
+          "id": "contracts",
+          "title": "contracts",
+          "instructions": "Implement SPEC-001 contracts",
+          "owned_paths": [
+            "experiments/android/contracts",
+            "docs/cinchrt.md",
+            "experiments/phase0/android.md",
+            "experiments/phase0/README.md"
+          ],
+          "acceptance_criteria": [
+            "AC-9",
+            "AC-12"
+          ],
+          "context": {
+            "specSha256": "a246f2a5bcfe724f1a38f0b249dee65eff692f0273fe3edeefdf9fa37295783d",
+            "exclusions": [
+              "No nested dispatch, ledger edits or publishing"
+            ],
+            "contracts": [
+              {
+                "path": "factory/specs/SPEC-001-android-runtime-benchmark-tech-spec.md",
+                "sha256": "1ef215076f4d25c5a051297f4a7e338d0f2326b3b6fdeb89992f4f7d18bf9cf7"
+              }
+            ],
+            "terminology": [
+              {
+                "path": "factory/knowledge/GLOSSARY.md",
+                "sha256": "993b59cfa406ad6f5a1fded67a08319d23ccd962786a7cc212dd634832f07fed"
+              }
+            ],
+            "decisions": [],
+            "lessons": []
+          },
+          "depends_on": []
+        }
+      ]
+    }
+  ],
+  "runId": "RUN-20261226-001",
+  "spec_id": "SPEC-001",
+  "specSha256": "a246f2a5bcfe724f1a38f0b249dee65eff692f0273fe3edeefdf9fa37295783d",
+  "target_project": ".",
+  "base_head_ref": "611ebe1ad987994514d90444a7e6b9f3f631a449"
+}

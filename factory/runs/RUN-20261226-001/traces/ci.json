@@ -1,0 +1,1 @@
+{"name": "ci", "command": "cd experiments/android; npm ci --ignore-scripts", "exitCode": 0, "elapsedSeconds": 13.0, "completedAtUtc": "2026-12-26T02:20:35.446675+00:00"}

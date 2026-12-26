@@ -1,0 +1,154 @@
+[
+  {
+    "file": "experiments/android/app/src/test/java/org/toasteros/bench/TrialTest.kt",
+    "testName": "validatesOrderAndWatchdogs",
+    "redStateObserved": true,
+    "passAfterFix": true,
+    "redStateEvidence": ".\\gradlew.bat :app:testReleaseUnitTest --offline (naive implementations) ? Invalid order and time regression accepted, TrialTest.kt:10",
+    "negativeCase": "validatesOrderAndWatchdogs: Invalid order and time regression accepted, TrialTest.kt:10"
+  },
+  {
+    "file": "experiments/android/app/src/test/java/org/toasteros/bench/TrialTest.kt",
+    "testName": "rejectsStaleDuplicateAndInvalidReplies",
+    "redStateObserved": true,
+    "passAfterFix": true,
+    "redStateEvidence": ".\\gradlew.bat :app:testReleaseUnitTest --offline (naive implementations) ? Rejected or duplicate reply accepted, TrialTest.kt:24",
+    "negativeCase": "rejectsStaleDuplicateAndInvalidReplies: Rejected or duplicate reply accepted, TrialTest.kt:24"
+  },
+  {
+    "file": "experiments/android/app/src/test/java/org/toasteros/bench/TrialTest.kt",
+    "testName": "detectsLostResidentSession",
+    "redStateObserved": true,
+    "passAfterFix": true,
+    "redStateEvidence": ".\\gradlew.bat :app:testReleaseUnitTest --offline (naive implementations) ? Lost model session accepted, TrialTest.kt:35",
+    "negativeCase": "detectsLostResidentSession: Lost model session accepted, TrialTest.kt:35"
+  },
+  {
+    "file": "experiments/android/assets/assets.test.mjs",
+    "testName": "rejects extra bytes, wrong neighbor and missing backup",
+    "redStateObserved": true,
+    "passAfterFix": true,
+    "redStateEvidence": "node --test assets/assets.test.mjs (isolated mutations) ? READBACK exception missing on wrong bytes",
+    "negativeCase": "rejects extra bytes, wrong neighbor and missing backup: READBACK exception missing on wrong bytes"
+  },
+  {
+    "file": "experiments/android/assets/assets.test.mjs",
+    "testName": "echo cannot signal success and nonzero shell status fails",
+    "redStateObserved": true,
+    "passAfterFix": true,
+    "redStateEvidence": "node --test assets/assets.test.mjs (isolated mutations) ? STEP_FAILED exception missing on nonzero exit",
+    "negativeCase": "echo cannot signal success and nonzero shell status fails: STEP_FAILED exception missing on nonzero exit"
+  },
+  {
+    "file": "experiments/android/assets/assets.test.mjs",
+    "testName": "pinned inventory fails closed for changed bytes, missing and added files",
+    "redStateObserved": true,
+    "passAfterFix": true,
+    "redStateEvidence": "node --test assets/assets.test.mjs (isolated mutations) ? Asset inventory exception missing on digest mismatch",
+    "negativeCase": "pinned inventory fails closed for changed bytes, missing and added files: Asset inventory exception missing on digest mismatch"
+  },
+  {
+    "file": "experiments/android/contracts/contracts.test.mjs",
+    "testName": "closed telemetry rejects leaks, bad provenance, clock and derived costs",
+    "redStateObserved": true,
+    "passAfterFix": true,
+    "redStateEvidence": "node --test contracts/contracts.test.mjs (passthrough validators and empty reporter) ? Missing expected exception on extra telemetry field",
+    "negativeCase": "closed telemetry rejects leaks, bad provenance, clock and derived costs: Missing expected exception on extra telemetry field"
+  },
+  {
+    "file": "experiments/android/contracts/contracts.test.mjs",
+    "testName": "execution fixtures enforce stream shapes, UTF-8, producer loss and workspace confinement",
+    "redStateObserved": true,
+    "passAfterFix": true,
+    "redStateEvidence": "node --test contracts/contracts.test.mjs (passthrough validators and empty reporter) ? Missing expected exception on invalid execution envelope",
+    "negativeCase": "execution fixtures enforce stream shapes, UTF-8, producer loss and workspace confinement: Missing expected exception on invalid execution envelope"
+  },
+  {
+    "file": "experiments/android/contracts/contracts.test.mjs",
+    "testName": "paired report rejects incorrect controls and mixed profiles",
+    "redStateObserved": true,
+    "passAfterFix": true,
+    "redStateEvidence": "node --test contracts/contracts.test.mjs (passthrough validators and empty reporter) ? Missing expected exception on wrong control",
+    "negativeCase": "paired report rejects incorrect controls and mixed profiles: Missing expected exception on wrong control"
+  },
+  {
+    "file": "experiments/android/contracts/contracts.test.mjs",
+    "testName": "primary p90, worst memory and lifecycle gates reject missing or failed evidence",
+    "redStateObserved": true,
+    "passAfterFix": true,
+    "redStateEvidence": "node --test contracts/contracts.test.mjs (passthrough validators and empty reporter) ? Empty report lacked javascript candidate for p90 check",
+    "negativeCase": "primary p90, worst memory and lifecycle gates reject missing or failed evidence: Empty report lacked javascript candidate for p90 check"
+  },
+  {
+    "file": "experiments/android/host/driver.test.mjs",
+    "testName": "malformed clock replies leave the last valid journal state intact",
+    "redStateObserved": true,
+    "passAfterFix": true,
+    "redStateEvidence": "node --test --test-name-pattern 'malformed clock' experiments/android/host/driver.test.mjs ? deepStrictEqual failed after rejected event gap mutated journal state",
+    "negativeCase": "malformed clock replies leave the last valid journal state intact: deepStrictEqual failed after rejected event gap mutated journal state"
+  },
+  {
+    "file": "experiments/android/host/driver.test.mjs",
+    "testName": "whole-job watchdog allows probes without relaxing measured steps",
+    "redStateObserved": true,
+    "passAfterFix": true,
+    "redStateEvidence": "node --test --test-name-pattern whole-job experiments/android/host/driver.test.mjs ? Expected 150000 ms probe deadline but received 30000",
+    "negativeCase": "whole-job watchdog allows probes without relaxing measured steps: Expected 150000 ms probe deadline but received 30000"
+  },
+  {
+    "file": "experiments/android/host/driver.test.mjs",
+    "testName": "seed rotation and PSS control precedence",
+    "redStateObserved": true,
+    "passAfterFix": true,
+    "redStateEvidence": "node --test driver.test.mjs (initial stubs) ? Stub timing count 0 instead of 84",
+    "negativeCase": "seed rotation and PSS control precedence: Stub timing count 0 instead of 84"
+  },
+  {
+    "file": "experiments/android/host/driver.test.mjs",
+    "testName": "fresh process, watchdog and timing without profiler",
+    "redStateObserved": true,
+    "passAfterFix": true,
+    "redStateEvidence": "node --test driver.test.mjs (initial stubs) ? Missing force-stop/start assertion",
+    "negativeCase": "fresh process, watchdog and timing without profiler: Missing force-stop/start assertion"
+  },
+  {
+    "file": "experiments/android/host/driver.test.mjs",
+    "testName": "interrupted resume is append-only and does not replace a failed primary",
+    "redStateObserved": true,
+    "passAfterFix": true,
+    "redStateEvidence": "node --test driver.test.mjs (initial stubs) ? Pending journal lacked start method",
+    "negativeCase": "interrupted resume is append-only and does not replace a failed primary: Pending journal lacked start method"
+  },
+  {
+    "file": "experiments/android/host/driver.test.mjs",
+    "testName": "PSS parser rejects unrelated bindings, recycled PID and missing totals",
+    "redStateObserved": true,
+    "passAfterFix": true,
+    "redStateEvidence": "node --test driver.test.mjs (initial stubs) ? undefined instead of 2048 KiB",
+    "negativeCase": "PSS parser rejects unrelated bindings, recycled PID and missing totals: undefined instead of 2048 KiB"
+  },
+  {
+    "file": "experiments/android/host/driver.test.mjs",
+    "testName": "Perfetto simultaneous sums reject gaps, partial polls and PID reuse",
+    "redStateObserved": true,
+    "passAfterFix": true,
+    "redStateEvidence": "node --test driver.test.mjs (before correction) ? TRACE_FORMAT on valid quoted CSV",
+    "negativeCase": "Perfetto simultaneous sums reject gaps, partial polls and PID reuse: TRACE_FORMAT on valid quoted CSV"
+  },
+  {
+    "file": "experiments/android/host/driver.test.mjs",
+    "testName": "resident PSS records model provenance and signed deltas against matching N only",
+    "redStateObserved": true,
+    "passAfterFix": true,
+    "redStateEvidence": "node --test driver.test.mjs (before correction) ? Missing expected rejection for mismatched control model hash",
+    "negativeCase": "resident PSS records model provenance and signed deltas against matching N only: Missing expected rejection for mismatched control model hash"
+  },
+  {
+    "file": "experiments/android/host/driver.test.mjs",
+    "testName": "lifecycle rejects stale handles or silent replay",
+    "redStateObserved": true,
+    "passAfterFix": true,
+    "redStateEvidence": "node --test driver.test.mjs (initial stubs) ? Missing rejection for stale state or silent replay",
+    "negativeCase": "lifecycle rejects stale handles or silent replay: Missing rejection for stale state or silent replay"
+  }
+]

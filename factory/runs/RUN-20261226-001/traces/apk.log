@@ -1,0 +1,13 @@
+> verify-apk
+> node assets/verify-apk.mjs
+
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Verified ARM64 release package, pinned offline assets: 22
+APK sha256: dca132c5ccd578ab65f7b47bb6284cd9aeb6d068208eb96e5a1f597d15e867fb

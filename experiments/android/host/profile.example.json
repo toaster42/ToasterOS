@@ -1,0 +1,21 @@
+{
+  "serial": "REPLACE_WITH_ADB_SERIAL",
+  "deviceAlias": "phone-a",
+  "runId": "trial-4096",
+  "seed": 127,
+  "modelId": "local-model",
+  "modelSha256": "REPLACE_WITH_LOWERCASE_SHA256",
+  "quantization": "q4",
+  "delegate": "CPU",
+  "contextWindowRequested": 4096,
+  "traceProcessor": "trace_processor_shell",
+  "output": "results",
+  "budgets": {
+    "firstCall": null,
+    "liveDelta": null,
+    "retainedDelta": null,
+    "liveVsNative": null,
+    "retainedVsNative": null
+  },
+  "finalists": []
+}
